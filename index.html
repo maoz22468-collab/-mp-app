@@ -3,8 +3,8 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <!-- Outbound: own origin only, plus api.anthropic.com for the user-approved AI gate (see src/lib/ai.ts). -->
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self' blob:; connect-src 'self' https://api.anthropic.com; img-src 'self' blob: data:; media-src 'self' blob:; style-src 'self' 'unsafe-inline'; font-src 'self'; object-src 'none'; frame-src 'self' blob:; base-uri 'none'; form-action 'none'" />
+    <!-- Outbound: own origin, api.anthropic.com (user-approved AI gate, src/lib/ai.ts) and api.github.com (end-to-end encrypted device sync, src/lib/sync.ts: ciphertext only). -->
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self' blob:; connect-src 'self' https://api.anthropic.com https://api.github.com; img-src 'self' blob: data:; media-src 'self' blob:; style-src 'self' 'unsafe-inline'; font-src 'self'; object-src 'none'; frame-src 'self' blob:; base-uri 'none'; form-action 'none'" />
     <meta name="referrer" content="no-referrer" />
     <meta name="theme-color" content="#1f2a1c" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
@@ -15,7 +15,7 @@
     <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
     <link rel="icon" href="./icon-192.png" />
     <title>מרכז הפיקוד</title>
-    <script type="module" crossorigin src="./assets/index-D4QpGB69.js"></script>
+    <script type="module" crossorigin src="./assets/index-GYLOiY-u.js"></script>
     <link rel="stylesheet" crossorigin href="./assets/index-ALCTQMI6.css">
   </head>
   <body>
